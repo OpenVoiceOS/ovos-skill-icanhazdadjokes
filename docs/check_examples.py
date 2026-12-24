@@ -37,6 +37,8 @@ def same(label, documented, actual):
 
 
 def lines(path):
+    if path.suffix == ".voc" and not path.is_file():
+        return []  # voc_match gives False for a missing .voc file
     text = path.read_text(encoding="utf-8")
     return [s for s in (l.strip() for l in text.splitlines())
             if s and not s.startswith("#")]
@@ -130,12 +132,16 @@ def templates_matching(sentence, lang):
     return [m.groupdict().get("query") for m in found if m]
 
 
+def matches(words, text):
+    """voc_match: a word matches as whole words inside the text."""
+    return any(re.search(rf"\b{re.escape(plain(w))}\b", plain(text), re.I)
+               for w in words)
+
+
 def category_dialog(query, lang):
     """The dialog the skill speaks for a category request."""
     for name, dialog in ORDER:
-        words = lines(LOCALE / lang / f"{name}.voc")
-        if any(re.search(rf"\b{re.escape(plain(w))}\b", plain(query), re.I)
-               for w in words):
+        if matches(lines(LOCALE / lang / f"{name}.voc"), query):
             if dialog.startswith("puns"):
                 dialog = "puns" if (LOCALE / lang / "puns.dialog").is_file() else "general_jokes"
             if (LOCALE / lang / f"{dialog}.dialog").is_file():
@@ -205,13 +211,11 @@ for cell, said, dialog in table:
 categories = [name for name, _ in ORDER]
 shared = []
 for lang in LANGS:
-    words = {}
-    for name in categories:
-        for word in lines(LOCALE / lang / f"{name}.voc"):
-            found = words.setdefault(word.lower(), [])
-            if name not in found:
-                found.append(name)
-    shared += [(lang, w, c) for w, c in words.items() if len(c) > 1]
+    vocs = {n: lines(LOCALE / lang / f"{n}.voc") for n in categories}
+    for word in dict.fromkeys(w.lower() for n in categories for w in vocs[n]):
+        found = [n for n in categories if matches(vocs[n], word)]
+        if len(found) > 1:
+            shared.append((lang, word, found))
 same("shared words",
      [(code(l)[0], w, code(c)) for l, w, c, _ in
       rows(VOICE, "| Language | Word |")], shared)

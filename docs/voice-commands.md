@@ -56,14 +56,20 @@ The skill speaks `no_joke.dialog`, which names what you asked for, in two cases:
 
 Only `fr-FR` has `dark_jokes.dialog`.
 A request for dark humor in another language gets the `no_joke` answer.
+In `pt-BR`, this is not true when the category part of the sentence holds `piada`, a `pun` word.
 
-Some words name two categories, so the second category does not answer to them:
+Some words match two categories, so the second category does not answer to them:
 
 | Language | Word | Categories | Result |
 |---|---|---|---|
 | `cs-CZ` | peprný | `beauf`, `edgy` | A `beauf` joke |
 | `kab` | imcumen | `dark`, `edgy` | The `no_joke` answer |
+| `pt-BR` | piada de mau gosto | `pun`, `beauf` | A general joke |
+| `pt-BR` | piada de humor negro | `pun`, `dark` | A general joke |
+| `pt-BR` | piada picante | `pun`, `edgy` | A general joke |
 | `ru-RU` | пошлые | `beauf`, `edgy` | A `beauf` joke |
+
+A `pt-BR` row applies when the category part holds the whole phrase, with `piada` in it.
 
 ## Requests without a category
 

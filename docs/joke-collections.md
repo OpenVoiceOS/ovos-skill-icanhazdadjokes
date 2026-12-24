@@ -49,7 +49,8 @@ For example, a Basque request without a category has two possible jokes.
 
 The French files are the source of the `beauf`, `blondes` and `edgy` collections.
 The other languages have machine translations of these collections.
-All `es-CO` and `fa-IR` files are machine translations of the `en-US` files.
+The `es-CO` `.dialog` files are copies of the `es-ES` files, but `dad_jokes.dialog` has one line less.
+The `fa-IR` `.dialog` files are machine translations of the `en-US` files.
 The words of the `beauf`, `blondes`, `dark` and `edgy` categories are machine translations in each language.
 No native speaker vouches for these translations.
 

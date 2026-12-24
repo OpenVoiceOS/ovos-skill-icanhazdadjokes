@@ -37,11 +37,12 @@ The end-to-end tests load intent models, which need a network connection on the 
 - An `en-US` dialog line has no `( ) [ ] { } |` outside a `{name}` slot (same file).
 - Each locale ships each `en-US` `.intent` file (`test/end2end/test_golden_utterances.py`).
 - Each locale with an intent has a `golden_utterances_<lang>.jsonl` file with a row for each intent (same file).
-- A golden row routes to its intent. A negative row routes to no intent of the skill (same file).
-- The minimum routing rate is `ovoscope_min_routing_rate` in `pyproject.toml`.
+- A golden row that misses its intent is skipped and counted as a miss (same file).
+- A negative row that reaches an intent of the skill is skipped and counted as a miss (same file).
+- The run fails when the routing rate is below `ovoscope_min_routing_rate` in `pyproject.toml`.
 - The `fr-FR` category collections share no line (`test/end2end/test_local_categories.py`).
 - The `en-US` `dad`, `chuck_norris`, `dev` and `general` collections share no line (`test/end2end/test_intents_en_us.py`).
-- A pull request must keep the `en-US` files (`skill-check.yml`, `fail_on_missing_en_us`).
+- The `locale/en-US/` directory must exist (`skill-check.yml`, `fail_on_missing_en_us`).
 
 ## To add a category
 
