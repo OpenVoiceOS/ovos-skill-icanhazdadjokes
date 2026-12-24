@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.27.0a2](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/tree/0.27.0a2) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/compare/0.27.0a1...0.27.0a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#199](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/pull/199) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- ci: publish the alpha when a fork pull request is merged [\#196](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/pull/196) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- translate\(da-DK\): extend programmer.voc [\#195](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/pull/195) ([andlo](https://github.com/andlo))
+
 ## [0.27.0a1](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/tree/0.27.0a1) (2026-10-29)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/compare/0.26.0a3...0.27.0a1)
@@ -147,10 +157,6 @@
 ## [0.24.1a3](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/tree/0.24.1a3) (2026-09-18)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/compare/0.24.1a2...0.24.1a3)
-
-**Merged pull requests:**
-
-- Add m2v-multilingual test gate to end2end suite [\#94](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/pull/94) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.24.1a2](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/tree/0.24.1a2) (2026-09-18)
 
@@ -351,17 +357,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/compare/0.3.11a4...0.3.12a1)
 
-**Merged pull requests:**
-
-- fix: ship every en-US intent in all locales [\#95](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/pull/95) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [0.3.11a4](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/tree/0.3.11a4) (2026-08-12)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/compare/0.3.11a3...0.3.11a4)
-
-**Merged pull requests:**
-
-- test: add golden-utterance end2end suite \(en-US\) [\#92](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/pull/92) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.3.11a3](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/tree/0.3.11a3) (2026-08-01)
 
