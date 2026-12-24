@@ -24,6 +24,10 @@ LEADERS = ["pt-PT", "pt-BR", "es-CO", "fr-FR", "it-IT", "de-DE", "nl-NL",
 RESULTS = {"Dad joke": "dad_jokes", "Chuck Norris joke": "chuck_norris_jokes",
            "Programmer joke": "dev_jokes", "General joke": "general_jokes",
            "No joke": "no_joke"}
+# voice-commands "Result" column of the shared words
+SHARED_RESULTS = {"A `beauf` joke": "beauf_jokes",
+                  "A general joke": "general_jokes",
+                  "The `no_joke` answer": "no_joke"}
 SMALL = 20
 
 LANGS = sorted(d.name for d in LOCALE.iterdir() if d.is_dir())
@@ -215,9 +219,9 @@ for lang in LANGS:
     for word in dict.fromkeys(w.lower() for n in categories for w in vocs[n]):
         found = [n for n in categories if matches(vocs[n], word)]
         if len(found) > 1:
-            shared.append((lang, word, found))
+            shared.append((lang, word, found, category_dialog(word, lang)))
 same("shared words",
-     [(code(l)[0], w, code(c)) for l, w, c, _ in
+     [(code(l)[0], w, code(c), SHARED_RESULTS.get(r)) for l, w, c, r in
       rows(VOICE, "| Language | Word |")], shared)
 
 same("dark_jokes languages", ["fr-FR"],

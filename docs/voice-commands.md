@@ -55,10 +55,10 @@ The skill speaks `no_joke.dialog`, which names what you asked for, in two cases:
 - The category is `beauf`, `blondes`, `dark` or `edgy`, and the language has no dialog file for it.
 
 Only `fr-FR` has `dark_jokes.dialog`.
-A request for dark humor in another language gets the `no_joke` answer.
+A request for dark humor in another language gets the `no_joke` answer ([issue 198](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/issues/198)).
 In `pt-BR`, this is not true when the category part of the sentence holds `piada`, a `pun` word.
 
-Some words match two categories, so the second category does not answer to them:
+Some words match two categories, so the second category does not answer to them ([issue 197](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/issues/197)):
 
 | Language | Word | Categories | Result |
 |---|---|---|---|

@@ -43,7 +43,7 @@ Each of these files holds fewer than 20 jokes, so a user hears the same jokes ag
 - `hu-HU`: `chuck_norris_jokes` (1), `dev_jokes` (8).
 - `ru-RU`: `general_jokes` (14).
 
-For example, a Basque request without a category has two possible jokes.
+For example, a Basque request without a category has two possible jokes ([issue 198](https://github.com/OpenVoiceOS/ovos-skill-icanhazdadjokes/issues/198)).
 
 ## Translations
 
