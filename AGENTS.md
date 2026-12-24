@@ -14,7 +14,7 @@ It has one class, `JokingSkill`, and one intent, `joke.intent`.
 | `test/` | Unit tests for the handler and the locale files |
 | `test/end2end/` | ovoscope tests, golden and negative utterances |
 | `docs/` | User documentation and `check_examples.py` |
-| `.github/workflows/` | Callers of the shared `OpenVoiceOS/gh-automations` workflows |
+| `.github/workflows/` | Callers of the shared `OpenVoiceOS/gh-automations` workflows, and `conventional-label.yml`, which labels pull requests |
 
 ## Commands
 

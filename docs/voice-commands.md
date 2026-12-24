@@ -116,8 +116,8 @@ It comes from the `joke.intent` file of that language.
 | `ru-RU` | "рассмеши меня" | `dad_jokes` |
 | `sv-SE` | "säg ett skämt" | `dev_jokes` |
 
-Each `kab` sentence without a `{query}` part holds `baba`, the `kab` word for the `dad` category.
-So each of these sentences gets a dad joke.
+The `kab` sentence in the table also fits a `{query}` template, with `baba` as the category.
+`baba` is the `kab` word for the `dad` category, so the answer is a dad joke in both cases.
 
 ---
 
